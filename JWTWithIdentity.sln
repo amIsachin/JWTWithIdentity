@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JWTWithIdentity", "JWTWithIdentity\JWTWithIdentity.csproj", "{522A38D4-4380-4FCA-BB78-3C5BB89BDDAA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{522A38D4-4380-4FCA-BB78-3C5BB89BDDAA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{522A38D4-4380-4FCA-BB78-3C5BB89BDDAA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{522A38D4-4380-4FCA-BB78-3C5BB89BDDAA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{522A38D4-4380-4FCA-BB78-3C5BB89BDDAA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2A7B2626-273F-456C-8F5F-9344BF1297E2}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "S:\\.Net\\Learning\\JWTWithIdentity\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{522A38D4-4380-4FCA-BB78-3C5BB89BDDAA}|JWTWithIdentity\\JWTWithIdentity.csproj|s:\\.net\\learning\\jwtwithidentity\\jwtwithidentity\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522A38D4-4380-4FCA-BB78-3C5BB89BDDAA}|JWTWithIdentity\\JWTWithIdentity.csproj|solutionrelative:jwtwithidentity\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522A38D4-4380-4FCA-BB78-3C5BB89BDDAA}|JWTWithIdentity\\JWTWithIdentity.csproj|s:\\.net\\learning\\jwtwithidentity\\jwtwithidentity\\views\\authentication\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522A38D4-4380-4FCA-BB78-3C5BB89BDDAA}|JWTWithIdentity\\JWTWithIdentity.csproj|solutionrelative:jwtwithidentity\\views\\authentication\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522A38D4-4380-4FCA-BB78-3C5BB89BDDAA}|JWTWithIdentity\\JWTWithIdentity.csproj|s:\\.net\\learning\\jwtwithidentity\\jwtwithidentity\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{522A38D4-4380-4FCA-BB78-3C5BB89BDDAA}|JWTWithIdentity\\JWTWithIdentity.csproj|solutionrelative:jwtwithidentity\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{522A38D4-4380-4FCA-BB78-3C5BB89BDDAA}|JWTWithIdentity\\JWTWithIdentity.csproj|s:\\.net\\learning\\jwtwithidentity\\jwtwithidentity\\models\\registermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522A38D4-4380-4FCA-BB78-3C5BB89BDDAA}|JWTWithIdentity\\JWTWithIdentity.csproj|solutionrelative:jwtwithidentity\\models\\registermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "S:\\.Net\\Learning\\JWTWithIdentity\\JWTWithIdentity\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "JWTWithIdentity\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "S:\\.Net\\Learning\\JWTWithIdentity\\JWTWithIdentity\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "JWTWithIdentity\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T10:50:45.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "S:\\.Net\\Learning\\JWTWithIdentity\\JWTWithIdentity\\Views\\Authentication\\Register.cshtml",
+              "RelativeDocumentMoniker": "JWTWithIdentity\\Views\\Authentication\\Register.cshtml",
+              "ToolTip": "S:\\.Net\\Learning\\JWTWithIdentity\\JWTWithIdentity\\Views\\Authentication\\Register.cshtml",
+              "RelativeToolTip": "JWTWithIdentity\\Views\\Authentication\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T10:42:45.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthenticationController.cs",
+              "DocumentMoniker": "S:\\.Net\\Learning\\JWTWithIdentity\\JWTWithIdentity\\Controllers\\AuthenticationController.cs",
+              "RelativeDocumentMoniker": "JWTWithIdentity\\Controllers\\AuthenticationController.cs",
+              "ToolTip": "S:\\.Net\\Learning\\JWTWithIdentity\\JWTWithIdentity\\Controllers\\AuthenticationController.cs",
+              "RelativeToolTip": "JWTWithIdentity\\Controllers\\AuthenticationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T10:41:02.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegisterModel.cs",
+              "DocumentMoniker": "S:\\.Net\\Learning\\JWTWithIdentity\\JWTWithIdentity\\Models\\RegisterModel.cs",
+              "RelativeDocumentMoniker": "JWTWithIdentity\\Models\\RegisterModel.cs",
+              "ToolTip": "S:\\.Net\\Learning\\JWTWithIdentity\\JWTWithIdentity\\Models\\RegisterModel.cs",
+              "RelativeToolTip": "JWTWithIdentity\\Models\\RegisterModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T10:35:32.355Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
